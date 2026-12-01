@@ -40,9 +40,9 @@
 <div class="mx-auto max-w-3xl p-6 text-sm print:max-w-none print:p-0">
 	<div class="mb-6 flex items-center gap-2 print:hidden">
 		<Button variant="ghost" size="sm" href="/trips/{page.params.id}"><ArrowLeftIcon /> Back</Button>
-		<Button class="ml-auto" onclick={() => window.print()}
-			><PrinterIcon /> Print / Save as PDF</Button
-		>
+		<Button class="ml-auto" onclick={() => window.print()}>
+			<PrinterIcon /> Print / Save as PDF
+		</Button>
 	</div>
 
 	{#if !t}
@@ -92,13 +92,9 @@
 			<ul class="grid grid-cols-1 gap-1">
 				{#each sortChecklist(t.checklist_items) as item (item.id)}
 					<li class="flex gap-2">
-						<span class="font-mono"
-							>{item.status === 'done'
-								? '[x]'
-								: item.status === 'not_applicable'
-									? '[–]'
-									: '[ ]'}</span
-						>
+						<span class="font-mono">
+							{item.status === 'done' ? '[x]' : item.status === 'not_applicable' ? '[–]' : '[ ]'}
+						</span>
 						<span>
 							<b>{CHECKLIST_LABELS[item.item].label}</b>
 							<span class="text-muted-foreground">({STATUS_LABELS[item.status]})</span>

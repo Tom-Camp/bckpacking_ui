@@ -244,9 +244,9 @@
 							{item.name}
 							<span class="text-xs text-muted-foreground">· {categoryLabel(item)}</span>
 						</span>
-						<span class="text-muted-foreground tabular-nums"
-							>{formatWeight(item.weight_g, app.units)}</span
-						>
+						<span class="text-muted-foreground tabular-nums">
+							{formatWeight(item.weight_g, app.units)}
+						</span>
 					</button>
 				</li>
 			{/each}
@@ -279,9 +279,9 @@
 	<Dialog.Content>
 		<Dialog.Header>
 			<Dialog.Title>Copy gear from another trip</Dialog.Title>
-			<Dialog.Description
-				>Items already on this trip are kept; archived items are skipped.</Dialog.Description
-			>
+			<Dialog.Description>
+				Items already on this trip are kept; archived items are skipped.
+			</Dialog.Description>
 		</Dialog.Header>
 		<Select.Root type="single" bind:value={copySource}>
 			<Select.Trigger class="w-full">

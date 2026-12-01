@@ -103,9 +103,9 @@
 				<div class="grid grid-cols-1 gap-2">
 					<Label>Day</Label>
 					<Select.Root type="single" bind:value={form.day}>
-						<Select.Trigger class="w-full"
-							>{dayLabel(Number(form.day), trip.start_date)}</Select.Trigger
-						>
+						<Select.Trigger class="w-full">
+							{dayLabel(Number(form.day), trip.start_date)}
+						</Select.Trigger>
 						<Select.Content>
 							{#each Array.from({ length: days }, (_, i) => i + 1) as d (d)}
 								<Select.Item value={String(d)} label={dayLabel(d, trip.start_date)} />

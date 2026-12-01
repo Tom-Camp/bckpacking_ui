@@ -63,9 +63,9 @@
 	<div class="grid grid-cols-1 gap-6">
 		<div class="flex flex-col gap-3 sm:flex-row sm:items-start">
 			<div class="flex min-w-0 flex-1 items-start gap-2">
-				<Button variant="ghost" size="icon-sm" href="/" aria-label="All trips"
-					><ArrowLeftIcon /></Button
-				>
+				<Button variant="ghost" size="icon-sm" href="/" aria-label="All trips">
+					<ArrowLeftIcon />
+				</Button>
 				<div class="min-w-0">
 					<h1 class="text-2xl font-semibold tracking-tight">{t.name}</h1>
 					{#if t.area}<p class="text-sm text-muted-foreground">{t.area}</p>{/if}
@@ -120,9 +120,9 @@
 		<Dialog.Content class="max-h-[90svh] overflow-y-auto sm:max-w-2xl">
 			<Dialog.Header>
 				<Dialog.Title>Edit trip</Dialog.Title>
-				<Dialog.Description
-					>Changes save on this device and sync when you’re online.</Dialog.Description
-				>
+				<Dialog.Description>
+					Changes save on this device and sync when you’re online.
+				</Dialog.Description>
 			</Dialog.Header>
 			{#key editOpen}
 				<TripForm
