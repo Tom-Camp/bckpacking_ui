@@ -83,17 +83,18 @@
 								)}
 							>
 								{item.name}
-								{#if item.kind !== 'base'}<Badge variant="outline" class="ml-1">{item.kind}</Badge
-									>{/if}
+								{#if item.kind !== 'base'}<Badge variant="outline" class="ml-1">
+										{item.kind}
+									</Badge>{/if}
 								{#if item.archived_at}<Badge variant="secondary" class="ml-1">archived</Badge>{/if}
 							</p>
 							{#if item.notes}<p class="truncate text-xs text-muted-foreground">
 									{item.notes}
 								</p>{/if}
 						</button>
-						<span class="text-sm text-muted-foreground tabular-nums"
-							>{formatWeight(item.weight_g, app.units)}</span
-						>
+						<span class="text-sm text-muted-foreground tabular-nums">
+							{formatWeight(item.weight_g, app.units)}
+						</span>
 						{#if item.archived_at}
 							<OnlineButton
 								variant="ghost"

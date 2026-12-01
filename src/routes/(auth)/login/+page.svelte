@@ -51,9 +51,9 @@
 <Card.Root>
 	<Card.Header>
 		<Card.Title>Sign in</Card.Title>
-		<Card.Description
-			>Plan trips here. Your data stays on your phone for the trail.</Card.Description
-		>
+		<Card.Description>
+			Plan trips here. Your data stays on your phone for the trail.
+		</Card.Description>
 	</Card.Header>
 	<Card.Content>
 		<form class="grid grid-cols-1 gap-4" onsubmit={submit}>
@@ -76,8 +76,10 @@
 					<Label for="password">Password</Label>
 					<a
 						href="/forgot-password"
-						class="text-sm text-muted-foreground underline underline-offset-4">Forgot password?</a
+						class="text-sm text-muted-foreground underline underline-offset-4"
 					>
+						Forgot password?
+					</a>
 				</div>
 				<Input
 					id="password"

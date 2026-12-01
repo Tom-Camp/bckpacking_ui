@@ -253,9 +253,9 @@
 						{#each sortChecklist(t.checklist_items) as item (item.item)}
 							<li class="flex justify-between gap-4">
 								<span>{CHECKLIST_LABELS[item.item].label}</span>
-								<span class={item.status === 'todo' ? 'font-medium' : 'text-muted-foreground'}
-									>{STATUS_LABELS[item.status]}</span
-								>
+								<span class={item.status === 'todo' ? 'font-medium' : 'text-muted-foreground'}>
+									{STATUS_LABELS[item.status]}
+								</span>
 							</li>
 						{/each}
 					</ul>
@@ -282,14 +282,14 @@
 								<ul class="grid gap-1 text-sm">
 									{#each lines as line, i (i)}
 										<li class="flex gap-2">
-											<span class="font-mono" aria-label={line.packed ? 'Packed' : 'Not packed'}
-												>{line.packed ? '[x]' : '[ ]'}</span
-											>
+											<span class="font-mono" aria-label={line.packed ? 'Packed' : 'Not packed'}>
+												{line.packed ? '[x]' : '[ ]'}
+											</span>
 											<span class="min-w-0 flex-1 break-words">
 												{line.gear_item.name}{line.quantity > 1 ? ` ×${line.quantity}` : ''}
-												{#if line.gear_item.kind !== 'base'}<i class="text-muted-foreground"
-														>({line.gear_item.kind})</i
-													>{/if}
+												{#if line.gear_item.kind !== 'base'}<i class="text-muted-foreground">
+														({line.gear_item.kind})
+													</i>{/if}
 											</span>
 											<span class="tabular-nums">{formatWeight(gearLineWeight(line), units)}</span>
 										</li>

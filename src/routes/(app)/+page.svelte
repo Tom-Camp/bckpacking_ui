@@ -57,14 +57,14 @@
 							<Card.Title>{trip.name}</Card.Title>
 							<Card.Description class="flex flex-wrap gap-x-3 gap-y-1">
 								{#if trip.area}
-									<span class="flex items-center gap-1"
-										><MapPinIcon class="size-3.5" />{trip.area}</span
-									>
+									<span class="flex items-center gap-1">
+										<MapPinIcon class="size-3.5" />{trip.area}
+									</span>
 								{/if}
 								{#if dates}
-									<span class="flex items-center gap-1"
-										><CalendarIcon class="size-3.5" />{dates}</span
-									>
+									<span class="flex items-center gap-1">
+										<CalendarIcon class="size-3.5" />{dates}
+									</span>
 								{/if}
 							</Card.Description>
 						</Card.Header>

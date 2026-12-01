@@ -144,9 +144,9 @@
 												onclick={() => edit(f)}
 											>
 												{f.name}
-												{#if f.servings !== 1}<span class="text-muted-foreground"
-														>× {f.servings}</span
-													>{/if}
+												{#if f.servings !== 1}<span class="text-muted-foreground">
+														× {f.servings}
+													</span>{/if}
 											</button>
 											<span class="text-muted-foreground tabular-nums">
 												{Math.round(f.kcal * f.servings)} kcal · {formatWeight(

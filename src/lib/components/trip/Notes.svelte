@@ -44,9 +44,9 @@
 	<div class="grid grid-cols-1 gap-2">
 		<Textarea placeholder="Add a note: shuttle phone number, water report…" bind:value={draft} />
 		<div>
-			<OnlineButton size="sm" variant="outline" disabled={!draft.trim()} onclick={add}
-				>Add note</OnlineButton
-			>
+			<OnlineButton size="sm" variant="outline" disabled={!draft.trim()} onclick={add}>
+				Add note
+			</OnlineButton>
 		</div>
 	</div>
 </section>

@@ -130,9 +130,9 @@
 
 	<div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
 		<div class="grid grid-cols-1 gap-2">
-			<Label for="start-th"
-				>{form.trip_type === 'point-to-point' ? 'Start trailhead' : 'Trailhead'}</Label
-			>
+			<Label for="start-th">
+				{form.trip_type === 'point-to-point' ? 'Start trailhead' : 'Trailhead'}
+			</Label>
 			<Input id="start-th" bind:value={form.start_trailhead} />
 		</div>
 		{#if form.trip_type === 'point-to-point'}
@@ -176,8 +176,9 @@
 				/>
 				<span
 					class="pointer-events-none absolute inset-y-0 right-3 flex items-center text-sm text-muted-foreground"
-					>L</span
 				>
+					L
+				</span>
 			</div>
 		</div>
 	</div>

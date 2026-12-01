@@ -22,8 +22,9 @@
 	<Card.Header>
 		<Card.Title class="text-base">Pack weight</Card.Title>
 		<Card.Description>
-			<span class="text-2xl font-semibold text-foreground">{formatWeight(w.pack_g, app.units)}</span
-			>
+			<span class="text-2xl font-semibold text-foreground">
+				{formatWeight(w.pack_g, app.units)}
+			</span>
 			{#if w.body_pct !== null}
 				<span class="ml-2">{w.body_pct.toFixed(1)}% of body weight</span>
 			{/if}
