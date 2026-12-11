@@ -2,6 +2,17 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [0.0.3](https://github.com/Tom-Camp/bckpacking_ui/compare/v0.0.2...v0.0.3) (2026-12-11)
+
+### Features
+
+* **admin:** add Admin section with a read-only user list ([b4cf919](https://github.com/Tom-Camp/bckpacking_ui/commit/b4cf91927c180ead14e200f080ff0d5d0588d5e9)), closes [#117](https://github.com/Tom-Camp/bckpacking_ui/issues/117)
+* **admin:** allow admins to suspend users and update roles ([a527c6b](https://github.com/Tom-Camp/bckpacking_ui/commit/a527c6be18bdf0d27abdad957e4e43820694b8a1)), closes [#118](https://github.com/Tom-Camp/bckpacking_ui/issues/118)
+
+### Bug Fixes
+
+* **package.json:** revert assets generator ([229e2e3](https://github.com/Tom-Camp/bckpacking_ui/commit/229e2e3449c2d09b3af5f7acdceddb4c8e816b17))
+
 ## 0.0.2 (2026-10-31)
 
 ### Features
