@@ -38,14 +38,14 @@ jobs:
       # Argus maps OpenGrep ERROR to high, so this fails only on error-level rules;
       # warnings and notes show as code scanning alerts.
       - name: Run OpenGrep
-        uses: huntridge-labs/argus/.github/actions/scanner-opengrep@01b7d0040c1292b14a584a98171abe32f2a1e829 # 1.15.1
+        uses: huntridge-labs/argus/.github/actions/scanner-opengrep@3d522563b6a1b51818779e20e7ff3c2dd6c4fec7 # 1.16.0
         with:
           enable_code_security: 'true'
           fail_on_severity: 'high'
 
       - name: Run Gitleaks (Secrets Detection)
         if: ${{ !cancelled() }} # still scan when OpenGrep fails
-        uses: huntridge-labs/argus/.github/actions/scanner-gitleaks@01b7d0040c1292b14a584a98171abe32f2a1e829 # 1.15.1
+        uses: huntridge-labs/argus/.github/actions/scanner-gitleaks@3d522563b6a1b51818779e20e7ff3c2dd6c4fec7 # 1.16.0
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
@@ -67,7 +67,7 @@ jobs:
           persist-credentials: false
 
       - name: Generate SBOM
-        uses: huntridge-labs/argus/.github/actions/scanner-syft@01b7d0040c1292b14a584a98171abe32f2a1e829 # 1.15.1
+        uses: huntridge-labs/argus/.github/actions/scanner-syft@3d522563b6a1b51818779e20e7ff3c2dd6c4fec7 # 1.16.0
         with:
           scan_path: '.'
           output_format: 'cyclonedx-json'
@@ -100,7 +100,7 @@ jobs:
         continue-on-error: true
 
       - name: Generate combined summary
-        uses: huntridge-labs/argus/.github/actions/security-summary@01b7d0040c1292b14a584a98171abe32f2a1e829 # 1.15.1
+        uses: huntridge-labs/argus/.github/actions/security-summary@3d522563b6a1b51818779e20e7ff3c2dd6c4fec7 # 1.16.0
         with:
           post_pr_comment: 'true'
         continue-on-error: true
